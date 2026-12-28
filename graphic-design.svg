@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Graphic Design</title>
+  <rect width="640" height="360" fill="#f4efe8"/>
+  <rect x="70" y="70" width="500" height="220" rx="12" fill="#ffffff"/>
+  <circle cx="180" cy="180" r="75" fill="#e75b45"/>
+  <rect x="290" y="110" width="220" height="45" rx="8" fill="#21415c"/>
+  <rect x="290" y="175" width="170" height="18" rx="7" fill="#b4c3c9"/>
+  <rect x="290" y="210" width="220" height="18" rx="7" fill="#b4c3c9"/>
+</svg>
